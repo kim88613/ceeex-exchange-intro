@@ -2,6 +2,9 @@
 
 ![CEEEX 数字资产交易平台](./images/ceeex-banner.svg)
 
+> 🔗 **推荐注册链接**：https://ceeex.pro/#/register?promotionCode=ATL2QI&yuyan=en
+> 🎁 **邀请码**：`ATL2QI`
+
 ## 项目简介
 
 **CEEEX**（[https://ceeex.pro](https://ceeex.pro)）是一个面向全球用户的数字资产交易平台，提供简洁的 Web 端交易体验与移动端支持，覆盖主流币种的币币交易、资产管理与充提币服务。平台以“易用、稳定、可访问”为设计目标，适合希望快速上手数字资产交易的用户。
@@ -22,14 +25,16 @@
 - 希望进行 BTC、ETH、DOGE、XMR 等主流币种交易的用户
 - 关注基础安全流程（提币审核、地址确认）的交易用户
 
-## 邀请注册
+## 邀请注册（我的推荐）
 
-- **邀请码**：`<请填写你的邀请码>`
-- **推荐链接**：`<请填写你的推荐注册链接>`
+- **邀请码**：`ATL2QI`
+- **推荐链接**：[https://ceeex.pro/#/register?promotionCode=ATL2QI&yuyan=en](https://ceeex.pro/#/register?promotionCode=ATL2QI&yuyan=en)
+
+> 通过上方链接注册，或手动填写邀请码 `ATL2QI`，即可关联到我的推荐关系，并按平台规则享受对应的手续费减免/返佣福利（以平台实际规则为准）。
 
 ## 快速开始
 
-1. **访问官网/推荐链接**：打开 [https://ceeex.pro](https://ceeex.pro)（或直接使用上方推荐链接）
+1. **访问推荐注册链接**：打开 [https://ceeex.pro/#/register?promotionCode=ATL2QI&yuyan=en](https://ceeex.pro/#/register?promotionCode=ATL2QI&yuyan=en)
 2. **注册/登录账户**：完成账号注册与登录，注册时填写邀请码，并按需完成安全设置。
 3. **充值资产**：进入资产页面，选择对应币种获取充值地址并完成链上充值。
 4. **开始交易**：在交易页面选择交易对（如 BTC/USDT），使用限价或市价方式下单。
@@ -94,6 +99,7 @@
 ## 相关链接
 
 - 官网：https://ceeex.pro
+- 推荐注册（邀请码 `ATL2QI`）：https://ceeex.pro/#/register?promotionCode=ATL2QI&yuyan=en
 - 交易入口：https://ceeex.pro/#/exchange
 
 ## 免责声明
